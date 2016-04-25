@@ -6,6 +6,11 @@ This is a set of classes to create InfoVis charts. The main class is GeoTabulaIn
 
 **Usage**
 
+To visualize the matrix, this have to be an array of arrays:
+``` 
+var myMatrix = [[12, 23, 54, 23],[5, 8, 13, 1],[43, 4, 26, 30],[2, 52, 30, 68]]
+```
+
 ***ODMatrix***
 
 Create an instance of the class with parameters, and afterwards call ```createODMatrix()```
